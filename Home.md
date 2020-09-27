@@ -11,8 +11,12 @@ name: 이름
 saying: 명언
 ```
 
-- DB 연결
+- DB 연결 (MySQL)
 - DB 설계
+- 서버 배포
+- DB 배포
+
+
 
 
 
